@@ -5,7 +5,7 @@ This project demonstrates a manual **SQL Injection (SQLi)** attack on a login pa
 
 **Tools Used:**
 *   **Burp Suite Community Edition** (Proxy & Repeater)
-*   **Target:** VulnHub / TestPHP (Legal testing environment)
+*   **Target:** testphp.vulnweb.com — Acunetix's intentionally vulnerable test site (legal testing environment)
 *   **Technique:** Tautology Attack (`' OR 1=1`)
 
 ---
